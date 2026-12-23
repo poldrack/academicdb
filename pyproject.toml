@@ -23,7 +23,7 @@ dependencies = [
     "ipython>=8.31.0",
     "matplotlib>=3.10.0",
     # Django web interface dependencies
-    "django>=4.2,<5.0",
+    "django>=4.2,<6.0",
     "psycopg2-binary>=2.9.0",
     "django-allauth>=0.57.0",
     "django-extensions>=3.2.0",
